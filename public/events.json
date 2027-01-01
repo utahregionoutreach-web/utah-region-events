@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:05:55-07:00",
+  "generated_at": "2027-01-01T03:05:55-07:00",
   "event_count": 6,
   "events": [
     {
@@ -112,9 +112,9 @@
       "country": "United States",
       "location_label": "Orem, Utah, United States",
       "location_type": "In-person",
-      "latitude": null,
-      "longitude": null,
-      "coordinate_accuracy": "",
+      "latitude": 40.2932865,
+      "longitude": -111.6950421,
+      "coordinate_accuracy": "Exact address",
       "map_url": "https://www.google.com/maps/search/?api=1&query=250%20S%20State%20St%2C%20Orem%2C%20Utah%2C%2084058%2C%20United%20States",
       "theme": "",
       "short_description": "Pizza at Mountain Mike's in Orem at 4:30pm and then Skating at Classic Skating in Orem at 6pm",
